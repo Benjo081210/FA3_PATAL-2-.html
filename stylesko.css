@@ -1,0 +1,60 @@
+/* General body styling */
+body {
+  font-family: Arial, Helvetica, sans-serif; /* non-serif font */
+  margin: 0;
+  padding: 0;
+  background: #f2f2f2;
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* centers content horizontally */
+}
+
+/* Header image */
+img {
+  display: block;
+  max-width: 300px;  /* image will never go beyond 300px */
+  width: 100%;       /* scales smaller if screen is narrow */
+  height: 100;      /* keeps proportion */
+  margin: 20px auto;
+}
+
+/* Lyrics content area */
+main {
+  width: 40%;          /* slimmer box */
+  min-width: 250px;    /* prevents it from getting too small */
+  padding: 20px;
+  background: white;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  text-align: center;  /* center titles + lyrics */
+  border-radius: 8px;
+  margin-bottom: 80px; /* space above fixed box */
+}
+
+/* Song title + artist */
+main h2, main h3 {
+  margin: 5px 0;
+}
+
+/* Lyrics text */
+.lyrics {
+  line-height: 1.8;
+  white-space: pre-line; /* keeps line breaks without <br> */
+  text-align: center;
+}
+
+/* Fixed rectangle box (bottom-left) */
+.video-box {
+  position: fixed;
+  bottom: 10px;
+  left: 10px;
+  background: #444;
+  padding: 10px 15px;
+  border-radius: 5px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.3);
+}
+
+.video-box a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+}
